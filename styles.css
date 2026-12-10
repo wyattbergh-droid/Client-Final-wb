@@ -1,0 +1,60 @@
+:root {  /* 
+  /*Brand Color Palette*/
+  --aa-orange: #be662a;
+  --aa-orange-dark: #9a4c1c; /*hover/ visited*/
+  --aa-orange-light: #f6e8de; /* tinted backgrounds, highlights*/
+  --aa-black: #231f20;
+  --aa-white: #ffffff;
+
+  /* Gray scale(100 = lightest, 900 = darkest) */
+  --aa-gray-100: #f4f2f1; /*page section backgrounds */
+  --aa-gray-200: #e8e5e4; /* card backgrounds, table stripes*/
+  --aa-gray-300: #d9d6d6; /* borders/ dividers */
+  --aa-gray-500: #8a8485; /* secondary text */
+  --aa-gray-600: #6b6566;  /* secondary text */
+  --aa-gray-700: #4f4a4b;  /* body text on light backgrounds */
+  --aa-gray-800: #36312f;  /* footer, dark sections */
+}
+/* Main spacing and alignment */
+main {
+  margin: 0 2rem;
+}
+
+/* Nav bar styling and button customization */
+.bg-artisan-dark {
+  background-color: var(--aa-black);
+}
+
+.navbar-logo {
+  height: 6rem;
+  width: auto;
+}
+
+.btn-artisan {
+  background-color: var(--aa-orange);
+  border-color: var(--aa-orange);
+  color: var(--aa-white);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-artisan:hover,
+.btn-artisan:focus {
+  background-color: var(--aa-orange-dark);
+  /* darker orange on hover */
+  border-color: var(--aa-orange-dark);
+  color: var(--aa-white);
+}
+
+/* hero image */
+
+.hero-image, .hero {
+  object-position: 70% center;
+  width: 100%;
+}
+/* desktop full-width */
+@media (min-width: 992px) {
+
+  .nav-side { flex: 1 1 0; }   /* equal-width sides keep the logo centered */
+  
+}
