@@ -3,7 +3,7 @@
   --aa-orange: #be662a;
   --aa-orange-dark: #9a4c1c; /*hover/ visited*/
   --aa-orange-light: #f6e8de; /* tinted backgrounds, highlights*/
-  --aa-black: #231f20;
+  --aa-black: #0f0e0e;
   --aa-white: #ffffff;
 
   /* Gray scale(100 = lightest, 900 = darkest) */
@@ -14,6 +14,10 @@
   --aa-gray-600: #6b6566;  /* secondary text */
   --aa-gray-700: #4f4a4b;  /* body text on light backgrounds */
   --aa-gray-800: #36312f;  /* footer, dark sections */
+}
+
+body{
+  background-color: var(--aa-gray-800);
 }
 /* Main spacing and alignment */
 main {
@@ -46,15 +50,92 @@ main {
   color: var(--aa-white);
 }
 
-/* hero image */
-
-.hero-image, .hero {
-  object-position: 70% center;
+/*======================Phones & Tablets Hero Image ======================*/
+.hero-img {
+  display: block;
   width: 100%;
+  height: 300px;
+  object-fit: cover;              /* fill the space and crop instead of stretching */
+  object-position: 70% center;    /* keep the instructor and trainees in view */
+}
+
+.hero {
+  background-color: var(--aa-black);
+  border-radius: 10px;
+}
+
+.hero-content {
+  padding-bottom: 1rem;
+  color: var(--aa-gray-200);
+  text-align: center;
+}
+
+.hero-brand {
+  color: var(--aa-orange);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: .85rem;
+  margin-bottom: .5rem;
+  
+}
+
+.hero-slogan {
+  color: var(--aa-white);
+  font-weight: 800;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/*====================Feature section Phone===================*/
+#feature-section{
+  background-color: var(--aa-gray-500);
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  text-align: center;
+}
+
+.aa-feature-card {
+  background-color: var(--aa-orange-dark);
+  border: 4px solid var(--aa-black);
+  margin: 1rem;
+}
+
+.card-body h2{
+  font-weight: bold;
+  color: var(--aa-white);
+}
+
+.card-body p {
+  color: var(--aa-black)
+}
+/* Tablet breakpoint for responsive layouts and design */
+@media(min-width: 600px) {
+
 }
 /* desktop full-width */
 @media (min-width: 992px) {
 
   .nav-side { flex: 1 1 0; }   /* equal-width sides keep the logo centered */
+  
+  .hero {
+    position: relative;
+    min-height: 560px;
+    display:flex;
+    align-items: center;
+    overflow: hidden;
+  }
+  
+  .hero-img {
+    position: absolute;
+    height: 100%;
+  }
   
 }
