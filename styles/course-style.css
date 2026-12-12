@@ -1,0 +1,104 @@
+:root {  /* 
+  /*Brand Color Palette*/
+  --aa-orange: #be662a;
+  --aa-orange-dark: #9a4c1c; /*hover/ visited*/
+  --aa-orange-light: #f6e8de; /* tinted backgrounds, highlights*/
+  --aa-black: #0f0e0e;
+  --aa-white: #ffffff;
+
+  /* Gray scale(100 = lightest, 900 = darkest) */
+  --aa-gray-100: #f4f2f1; /*page section backgrounds */
+  --aa-gray-200: #e8e5e4; /* card backgrounds, table stripes*/
+  --aa-gray-300: #d9d6d6; /* borders/ dividers */
+  --aa-gray-500: #8a8485; /* secondary text */
+  --aa-gray-600: #6b6566;  /* secondary text */
+  --aa-gray-700: #4f4a4b;  /* body text on light backgrounds */
+  --aa-gray-800: #36312f;  /* footer, dark sections */
+}
+
+/* Main structure of the heading */
+.aa-courses {
+    background-color: var(--aa-black);
+}
+.aa-page-head {
+    background-color: var(--aa-gray-700);
+    color: var(--aa-gray-100);
+    padding: 2rem 1rem;
+    text-align: center;
+    letter-spacing: .1rem
+}
+
+.aa-page-head h1 {
+    color: var(--aa-white);
+    font-weight: bold;
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-bottom: .75rem;
+}
+
+.aa-page-head .lead{
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* Course Cards */
+.aa-courses{
+    padding-bottom: 2rem;
+}
+
+.row.g-4 {
+    justify-content: center;
+}
+.aa-course-card {
+    background-color: var(--aa-orange-dark);
+    border: 4px solid var(--aa-black);
+    overflow: hidden; /* keeps image inside bounds of cards */
+    margin-top: 1rem;
+}
+
+.aa-course-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 4px solid var(--aa-black);
+}
+
+.aa-course-card .card-title {
+    color: var(--aa-white);
+    font-weight: bold;
+}
+
+.aa-course-card p {
+    color: var(--aa-orange-light);
+}
+
+/* Button formatting */
+.aa-course-card .btn-artisan {
+    background-color: var(--aa-black);
+    border-color: var(--aa-black);
+}
+
+.aa-course-card .btn-artisan:hover,
+.aa-course-card .btn-artisan:focus-visible {
+  background-color: var(--aa-orange);
+  border-color: var(--aa-orange);
+}
+
+/*Private team booking */
+.aa-private-booking {
+    background-color: var(--aa-gray-700);
+    color: var(--aa-black);
+    padding: 2.5rem 1rem;
+
+}
+
+.aa-private-booking h2 {
+    font-weight: bolder;
+    margin-bottom: .5rem;
+}
+
+.aa-private-booking p {
+    font-weight: bold;
+    max-width: 36rem;
+    margin: 0 auto 1.5rem;
+}

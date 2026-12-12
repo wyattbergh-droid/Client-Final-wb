@@ -1,24 +1,35 @@
-:root {  /* 
+:root {
+  /* 
   /*Brand Color Palette*/
   --aa-orange: #be662a;
-  --aa-orange-dark: #9a4c1c; /*hover/ visited*/
-  --aa-orange-light: #f6e8de; /* tinted backgrounds, highlights*/
+  --aa-orange-dark: #9a4c1c;
+  /*hover/ visited*/
+  --aa-orange-light: #f6e8de;
+  /* tinted backgrounds, highlights*/
   --aa-black: #0f0e0e;
   --aa-white: #ffffff;
 
   /* Gray scale(100 = lightest, 900 = darkest) */
-  --aa-gray-100: #f4f2f1; /*page section backgrounds */
-  --aa-gray-200: #e8e5e4; /* card backgrounds, table stripes*/
-  --aa-gray-300: #d9d6d6; /* borders/ dividers */
-  --aa-gray-500: #8a8485; /* secondary text */
-  --aa-gray-600: #6b6566;  /* secondary text */
-  --aa-gray-700: #4f4a4b;  /* body text on light backgrounds */
-  --aa-gray-800: #36312f;  /* footer, dark sections */
+  --aa-gray-100: #f4f2f1;
+  /*page section backgrounds */
+  --aa-gray-200: #e8e5e4;
+  /* card backgrounds, table stripes*/
+  --aa-gray-300: #d9d6d6;
+  /* borders/ dividers */
+  --aa-gray-500: #8a8485;
+  /* secondary text */
+  --aa-gray-600: #6b6566;
+  /* secondary text */
+  --aa-gray-700: #4f4a4b;
+  /* body text on light backgrounds */
+  --aa-gray-800: #36312f;
+  /* footer, dark sections */
 }
 
-body{
+body {
   background-color: var(--aa-gray-800);
 }
+
 /* Main spacing and alignment */
 main {
   margin: 0 1rem;
@@ -55,8 +66,10 @@ main {
   display: block;
   width: 100%;
   height: 300px;
-  object-fit: cover;              /* fill the space and crop instead of stretching */
-  object-position: 70% center;    /* keep the instructor and trainees in view */
+  object-fit: cover;
+  /* fill the space and crop instead of stretching */
+  object-position: 70% center;
+  /* keep the instructor and trainees in view */
 }
 
 .hero {
@@ -76,7 +89,7 @@ main {
   letter-spacing: 2px;
   font-size: .85rem;
   margin-bottom: .5rem;
-  
+
 }
 
 .hero-slogan {
@@ -94,7 +107,7 @@ main {
 }
 
 /*====================Feature section Phone===================*/
-#feature-section{
+#feature-section {
   background-color: var(--aa-gray-500);
   padding-top: 1rem;
   padding-bottom: 1rem;
@@ -112,7 +125,7 @@ main {
 
 }
 
-.card-body h2{
+.card-body h2 {
   font-weight: bold;
   color: var(--aa-gray-700);
 }
@@ -152,6 +165,7 @@ main {
   background-color: var(--aa-gray-600);
   margin-top: .5rem;
 }
+
 .footer-brand {
   display: flex;
   flex-direction: column;
@@ -159,24 +173,28 @@ main {
   text-align: center;
   gap: 1rem;
 }
+
 .footer-logo {
   height: 8rem;
   width: auto;
   display: block;
 }
+
 .footer-brand p {
   margin: 0;
   font-weight: bold;
   max-width: 22rem;
   text-wrap: balance;
 }
+
 .social-list {
   display: flex;
   gap: 1.25rem;
   list-style: none;
-  padding: 0;
+  padding-left: 4.5rem;
   margin: 0;
 }
+
 .social-list a {
   color: var(--aa-orange);
   font-size: 35px;
@@ -191,12 +209,29 @@ main {
   font-size: 20px;
   font-weight: bold;
 }
-.footer-acc ul { list-style: none; padding-left: 0; margin: 0; }
-.footer-acc li { border-bottom: 1px solid var(--aa-gray-300); padding: .5rem 0; }
-.footer-collapse { padding-bottom: 14px; }
 
-.footer-acc { border-top: 1px solid var(--aa-gray-300); }
-.footer-section:last-child .footer-acc { border-bottom: 1px solid var(--aa-gray-300); }
+.footer-acc ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+.footer-acc li {
+  border-bottom: 1px solid var(--aa-gray-300);
+  padding: .5rem 0;
+}
+
+.footer-collapse {
+  padding-bottom: 14px;
+}
+
+.footer-acc {
+  border-top: 1px solid var(--aa-gray-300);
+}
+
+.footer-section:last-child .footer-acc {
+  border-bottom: 1px solid var(--aa-gray-300);
+}
 
 .footer-toggle {
   all: unset;
@@ -207,9 +242,20 @@ main {
   padding: 14px 0;
   cursor: pointer;
 }
-.footer-toggle:focus-visible { outline: 2px solid var(--aa-gray-300); outline-offset: 2px; }
-.footer-toggle::after { content: "−"; font-weight: 700; }
-.footer-toggle.collapsed::after { content: "+"; }
+
+.footer-toggle:focus-visible {
+  outline: 2px solid var(--aa-gray-300);
+  outline-offset: 2px;
+}
+
+.footer-toggle::after {
+  content: "−";
+  font-weight: 700;
+}
+
+.footer-toggle.collapsed::after {
+  content: "+";
+}
 
 .footer-bottom {
   margin-top: 2rem;
@@ -223,7 +269,7 @@ main {
 /* Tablet breakpoint for responsive layouts and design */
 @media(min-width: 768px) {
 
-  .aa-train-section{
+  .aa-train-section {
     width: 100%;
     display: inline-flex;
     flex-direction: row;
@@ -233,11 +279,13 @@ main {
   .aa-train-section.container {
     width: 49%;
   }
+
   .lift-img {
     float: right;
     width: 49%;
     height: auto;
   }
+
   /* Footer tablet */
   /* Brand becomes one horizontal strip */
   .footer-brand {
@@ -255,48 +303,79 @@ main {
   .footer-logo {
     justify-content: space-around;
   }
-  .footer-brand p { flex: 1; }
+
+  .footer-brand p {
+    flex: 1;
+  }
 
   /* Sections always open, no +/− */
-  .footer-collapse.collapse { display: block; height: auto; }
-  .footer-toggle { pointer-events: none; cursor: default; padding: 0 0 .75rem; }
-  .footer-toggle::after,
-  .footer-toggle.collapsed::after { content: none; }
-  .footer-acc,
-  .footer-section:last-child .footer-acc { border: 0; }
-  .footer-acc li { border-bottom: 0; }
+  .footer-collapse.collapse {
+    display: block;
+    height: auto;
+  }
 
-  .footer-bottom { text-align: left; }
+  .footer-toggle {
+    pointer-events: none;
+    cursor: default;
+    padding: 0 0 .75rem;
+  }
+
+  .footer-toggle::after,
+  .footer-toggle.collapsed::after {
+    content: none;
+  }
+
+  .footer-acc,
+  .footer-section:last-child .footer-acc {
+    border: 0;
+  }
+
+  .footer-acc li {
+    border-bottom: 0;
+  }
+
+  .footer-bottom {
+    text-align: left;
+  }
 }
 
 /* desktop full-width */
 @media (min-width: 992px) {
 
-  .nav-side { flex: 1 1 0; }   /* equal-width sides keep the logo centered */
-  .social-list{
+  .nav-side {
+    flex: 1 1 0;
+  }
+
+  /* equal-width sides keep the logo centered */
+  .social-list {
     padding-left: 0;
   }
+
   .footer-brand {
     width: 24%;
     flex-direction: row;
   }
+
   .hero {
     position: relative;
     min-height: 560px;
-    display:flex;
+    display: flex;
     align-items: center;
     overflow: hidden;
   }
-  
+
   .hero-img {
     position: absolute;
     height: 100%;
   }
-  
+
   /* Brand back to a left-aligned column */
   .footer-brand {
     flex-direction: column;
     align-items: flex-start;
   }
-  .footer-brand p { flex: none; }
+
+  .footer-brand p {
+    flex: none;
+  }
 }

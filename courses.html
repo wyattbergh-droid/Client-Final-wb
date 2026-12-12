@@ -13,7 +13,8 @@
         integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
         crossorigin="anonymous"></script>
     <script src="https://kit.fontawesome.com/30a4e55486.js" crossorigin="anonymous"></script>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/course-style.css">
 </head>
 
 <body>
@@ -52,7 +53,162 @@
     </nav>
 
     <main>
-        
+        <!-- ========== Page heading ========== -->
+        <section class="aa-page-head">
+            <div class="container">
+                <h1>Courses</h1>
+                <p class="lead">In-person courses taught on real tools and equipment. Filter by trade, then book seats
+                    for yourself or your crew.</p>
+            </div>
+        </section>
+
+        <!-- ========== course grid ========== -->
+        <section class="aa-courses" aria-labelledby="courses-heading">
+            <div class="container">
+                <h2 id="courses-heading" class="visually-hidden">Course list</h2>
+
+                <div class="row g-4">
+
+                    <!-- Course cards -->
+                    <div class="col-12 col-lg-9">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-4" id="course-grid">
+
+                            <!-- ===== Course card Modular so you can reuse this for extra cards needed ===== -->
+                            <div class="col" data-trade="forklift">
+                                <article class="card aa-course-card h-100">
+                                    <img src="imgs/forklift.jfif" class="card-img-top" alt="Instructor guiding student on operating a forklift">
+                                    <div class="card-body d-flex flex-column">
+                                        <p class="aa-course-tag">Training center</p>
+                                        <h3 class="card-title">Forklift Operation</h3>
+                                        <p>In person forklift class that teaches your crew the fundamentals of safely
+                                            operating a forklift.</p>
+                                        <ul class="aa-course-meta">
+                                            <li>Length · Email for more information</li>
+                                            <li>Certification earned</li>
+                                        </ul>
+                                        <div class="mt-auto d-flex gap-2">
+                                            <a href="register.html" class="btn btn-artisan">Book Seats</a>
+                                            <a href="calendar.html" class="btn btn-outline-light">View Dates</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                            <!-- ===== End Course card ===== -->
+
+                            <div class="col">
+                                <article class="card aa-course-card h-100">
+                                    <img src="imgs/forklift.jfif" class="card-img-top" alt="[What the photo shows]">
+                                    <div class="card-body d-flex flex-column">
+                                        <p class="aa-course-tag">Training center</p>
+                                        <h3 class="card-title">Boom Lift Operation</h3>
+                                        <p>In person boom lift class that teaches your crew the fundamentals of safely
+                                            operating a boom lift.</p>
+                                        <ul class="aa-course-meta">
+                                            <li>Length · Email for more information</li>
+                                            <li>Certification earned</li>
+                                        </ul>
+                                        <div class="mt-auto d-flex gap-2">
+                                            <a href="register.html" class="btn btn-artisan">Book Seats</a>
+                                            <a href="calendar.html" class="btn btn-outline-light">View Dates</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col">
+                                <article class="card aa-course-card h-100">
+                                    <img src="imgs/forklift.jfif" class="card-img-top" alt="[What the photo shows]">
+                                    <div class="card-body d-flex flex-column">
+                                        <p class="aa-course-tag">Training center</p>
+                                        <h3 class="card-title">Scissor Lift Operation</h3>
+                                        <p>In person Scissor Lift class that teaches your crew the fundamentals of safely
+                                            operating a Scissor Lift.</p>
+                                        <ul class="aa-course-meta">
+                                            <li>Length · Email for more information</li>
+                                            <li>Certification earned</li>
+                                        </ul>
+                                        <div class="mt-auto d-flex gap-2">
+                                            <a href="register.html" class="btn btn-artisan">Book Seats</a>
+                                            <a href="calendar.html" class="btn btn-outline-light">View Dates</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col">
+                                <article class="card aa-course-card h-100">
+                                    <img src="imgs/forklift.jfif" class="card-img-top" alt="[What the photo shows]">
+                                    <div class="card-body d-flex flex-column">
+                                        <p class="aa-course-tag">Training center</p>
+                                        <h3 class="card-title">Rigging Course</h3>
+                                        <p>In person riggin class teaching your crew how to safely setup rigging equipment emphasizing safety.</p>
+                                        <ul class="aa-course-meta">
+                                            <li>Length · Email for more information</li>
+                                            <li>Certification earned</li>
+                                        </ul>
+                                        <div class="mt-auto d-flex gap-2">
+                                            <a href="register.html" class="btn btn-artisan">Book Seats</a>
+                                            <a href="calendar.html" class="btn btn-outline-light">View Dates</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col">
+                                <article class="card aa-course-card h-100">
+                                    <img src="imgs/forklift.jfif" class="card-img-top" alt="[What the photo shows]">
+                                    <div class="card-body d-flex flex-column">
+                                        <p class="aa-course-tag">Training center</p>
+                                        <h3 class="card-title">Metal Stud Framing</h3>
+                                        <p>In person forklift class that teaches your crew the fundamentals of safely
+                                            operating a forklift.</p>
+                                        <ul class="aa-course-meta">
+                                            <li>Length · Email for more information</li>
+                                            <li>Certification earned</li>
+                                        </ul>
+                                        <div class="mt-auto d-flex gap-2">
+                                            <a href="register.html" class="btn btn-artisan">Book Seats</a>
+                                            <a href="calendar.html" class="btn btn-outline-light">View Dates</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+
+                            <div class="col">
+                                <article class="card aa-course-card h-100">
+                                    <img src="imgs/forklift.jfif" class="card-img-top" alt="[What the photo shows]">
+                                    <div class="card-body d-flex flex-column">
+                                        <p class="aa-course-tag">Training center</p>
+                                        <h3 class="card-title">Forklift Operation</h3>
+                                        <p>In person forklift class that teaches your crew the fundamentals of safely
+                                            operating a forklift.</p>
+                                        <ul class="aa-course-meta">
+                                            <li>Length · Email for more information</li>
+                                            <li>Certification earned</li>
+                                        </ul>
+                                        <div class="mt-auto d-flex gap-2">
+                                            <a href="register.html" class="btn btn-artisan">Book Seats</a>
+                                            <a href="calendar.html" class="btn btn-outline-light">View Dates</a>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== On-site training private booking ========== -->
+        <section class="aa-private-booking">
+            <div class="container text-center">
+                <h2>Want a private session for your crew?</h2>
+                <p>We bring the training to your job site, or book the whole shop for your team.</p>
+                <a href="register.html" class="btn btn-artisan btn-lg">Request On-Site Training</a>
+            </div>
+        </section>
+
     </main>
 
     <footer class="site-footer">
