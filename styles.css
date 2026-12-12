@@ -21,7 +21,7 @@ body{
 }
 /* Main spacing and alignment */
 main {
-  margin: 0 2rem;
+  margin: 0 1rem;
 }
 
 /* Nav bar styling and button customization */
@@ -61,7 +61,6 @@ main {
 
 .hero {
   background-color: var(--aa-black);
-  border-radius: 10px;
 }
 
 .hero-content {
@@ -102,29 +101,185 @@ main {
   text-align: center;
 }
 
+#feature-statement {
+  color: var(--aa-gray-800);
+  font-weight: bold;
+}
+
 .aa-feature-card {
-  background-color: var(--aa-orange-dark);
+  background-color: var(--aa-orange);
   border: 4px solid var(--aa-black);
-  margin: 1rem;
+
 }
 
 .card-body h2{
   font-weight: bold;
-  color: var(--aa-white);
+  color: var(--aa-gray-700);
 }
 
 .card-body p {
-  color: var(--aa-black)
+  color: var(--aa-gray-300);
+  text-align: left;
+  font-weight: bold;
 }
-/* Tablet breakpoint for responsive layouts and design */
-@media(min-width: 600px) {
 
+/*Training section*/
+.aa-train-section {
+  background-color: var(--aa-black);
+  color: var(--aa-white);
+  padding: 1rem;
 }
+
+.aa-train-section h3 {
+  font-weight: bold;
+  border-bottom: 1px solid var(--aa-gray-500)
+}
+
+.aa-train-section p {
+  color: var(--aa-gray-300);
+}
+
+.lift-img {
+  object-fit: cover;
+  object-position: 70% center;
+  width: 100%;
+  height: 300px;
+}
+
+
+/* Mobile uses the entire width of the footer in line with the text as a clickable accordion to display contents */
+.site-footer {
+  background-color: var(--aa-gray-600);
+  margin-top: .5rem;
+}
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+.footer-logo {
+  height: 8rem;
+  width: auto;
+  display: block;
+}
+.footer-brand p {
+  margin: 0;
+  font-weight: bold;
+  max-width: 22rem;
+  text-wrap: balance;
+}
+.social-list {
+  display: flex;
+  gap: 1.25rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.social-list a {
+  color: var(--aa-orange);
+  font-size: 35px;
+  line-height: 1;
+  text-decoration: none;
+}
+
+/* Accordion sections */
+.footer-acc a {
+  text-decoration: none;
+  color: var(--aa-orange);
+  font-size: 20px;
+  font-weight: bold;
+}
+.footer-acc ul { list-style: none; padding-left: 0; margin: 0; }
+.footer-acc li { border-bottom: 1px solid var(--aa-gray-300); padding: .5rem 0; }
+.footer-collapse { padding-bottom: 14px; }
+
+.footer-acc { border-top: 1px solid var(--aa-gray-300); }
+.footer-section:last-child .footer-acc { border-bottom: 1px solid var(--aa-gray-300); }
+
+.footer-toggle {
+  all: unset;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  padding: 14px 0;
+  cursor: pointer;
+}
+.footer-toggle:focus-visible { outline: 2px solid var(--aa-gray-300); outline-offset: 2px; }
+.footer-toggle::after { content: "−"; font-weight: 700; }
+.footer-toggle.collapsed::after { content: "+"; }
+
+.footer-bottom {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--aa-gray-500);
+  text-align: center;
+  color: var(--aa-black);
+  font-weight: bold;
+}
+
+/* Tablet breakpoint for responsive layouts and design */
+@media(min-width: 768px) {
+
+  .aa-train-section{
+    width: 100%;
+    display: inline-flex;
+    flex-direction: row;
+    margin-bottom: 1rem;
+  }
+
+  .aa-train-section.container {
+    width: 49%;
+  }
+  .lift-img {
+    float: right;
+    width: 49%;
+    height: auto;
+  }
+  /* Footer tablet */
+  /* Brand becomes one horizontal strip */
+  .footer-brand {
+    flex-direction: column;
+    justify-content: space-evenly;
+    text-align: center;
+    padding-top: 1rem;
+    width: 49%;
+  }
+
+  .social-list {
+    padding-left: 4.5rem;
+  }
+
+  .footer-logo {
+    justify-content: space-around;
+  }
+  .footer-brand p { flex: 1; }
+
+  /* Sections always open, no +/− */
+  .footer-collapse.collapse { display: block; height: auto; }
+  .footer-toggle { pointer-events: none; cursor: default; padding: 0 0 .75rem; }
+  .footer-toggle::after,
+  .footer-toggle.collapsed::after { content: none; }
+  .footer-acc,
+  .footer-section:last-child .footer-acc { border: 0; }
+  .footer-acc li { border-bottom: 0; }
+
+  .footer-bottom { text-align: left; }
+}
+
 /* desktop full-width */
 @media (min-width: 992px) {
 
   .nav-side { flex: 1 1 0; }   /* equal-width sides keep the logo centered */
-  
+  .social-list{
+    padding-left: 0;
+  }
+  .footer-brand {
+    width: 24%;
+    flex-direction: row;
+  }
   .hero {
     position: relative;
     min-height: 560px;
@@ -138,4 +293,10 @@ main {
     height: 100%;
   }
   
+  /* Brand back to a left-aligned column */
+  .footer-brand {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-brand p { flex: none; }
 }
