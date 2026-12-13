@@ -1,0 +1,77 @@
+:root {
+  /* 
+  /*Brand Color Palette*/
+  --aa-orange: #be662a;
+  --aa-orange-dark: #9a4c1c;
+  /*hover/ visited*/
+  --aa-orange-light: #f6e8de;
+  /* tinted backgrounds, highlights*/
+  --aa-black: #0f0e0e;
+  --aa-white: #ffffff;
+
+  /* Gray scale(100 = lightest, 900 = darkest) */
+  --aa-gray-100: #f4f2f1;
+  /*page section backgrounds */
+  --aa-gray-200: #e8e5e4;
+  /* card backgrounds, table stripes*/
+  --aa-gray-300: #d9d6d6;
+  /* borders/ dividers */
+  --aa-gray-500: #8a8485;
+  /* secondary text */
+  --aa-gray-600: #6b6566;
+  /* secondary text */
+  --aa-gray-700: #4f4a4b;
+  /* body text on light backgrounds */
+  --aa-gray-800: #36312f;
+  /* footer, dark sections */
+}
+
+.aa-calendar {
+    padding: 1.5rem;
+    background-color: var(--aa-black);
+}
+
+.aa-calendar h1 {
+    font-weight: 700;
+    color: var(--aa-white);
+}
+
+.aa-calendar p {
+    font-style: italic;
+    color: var(--aa-orange-light);
+}
+
+.aa-calendar iframe {
+    display: block;
+    width: 100%;
+    height: 450px;
+    background-color: var(--aa-white);
+}
+
+#mobile-calendar {
+    display: block;
+    max-width: 600px;
+}
+
+#desktop-calendar {
+    display: none;
+}
+.btn-artisan-black {
+    background-color: var(--aa-black);
+    color: var(--aa-white);
+}
+
+@media (min-width: 768px) {
+    .aa-calendar {
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    #mobile-calendar {
+        display: none;
+    }
+
+    #desktop-calendar {
+        display: block;
+    }
+}
